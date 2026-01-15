@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922876461304",
+    "project_id": "sono-java-app",
+    "storage_bucket": "sono-java-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922876461304:android:0e296b2503b00a872efb0d",
+        "android_client_info": {
+          "package_name": "de.mathiiis.sono"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBHyZvdf7gchpRXczqxrAQ90PGimTmf-s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
